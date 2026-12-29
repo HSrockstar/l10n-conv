@@ -1,3 +1,9 @@
+l10n-conv (1.0.11-1) unstable; urgency=medium
+
+  * Read the version from the package in the CLI test.
+
+ -- Daniel Nylander <daniel@danielnylander.se>  Tue, 29 Dec 2026 09:39:48 -0000
+
 l10n-conv (1.0.10-1) unstable; urgency=medium
 
   * Resolve Ruff findings in converters and the CLI. Update translation contribution links.

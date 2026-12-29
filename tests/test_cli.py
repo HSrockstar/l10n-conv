@@ -112,4 +112,5 @@ class TestVersion:
     def test_version(self, runner):
         result = runner.invoke(main, ["--version"])
         assert result.exit_code == 0
-        assert "1.0.9" in result.output
+        from l10n_conv import __version__
+        assert __version__ in result.output
