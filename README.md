@@ -4,6 +4,10 @@
 ![License](https://img.shields.io/badge/license-GPL--3.0-green)
 ![Python](https://img.shields.io/badge/python-3.9+-blue)
 
+## Release 1.0.11
+
+[Release 1.0.11](https://github.com/yeager/l10n-conv/releases/tag/v1.0.11) fixes the CLI version check.
+
 ## Description
 
 Universal localization file converter, validator, and compiler — **lupdate + lrelease for all l10n formats**. l10n-conv provides seamless conversion between different translation file formats, making it easy to migrate projects or work with multiple translation tools.
