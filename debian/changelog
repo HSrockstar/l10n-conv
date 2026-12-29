@@ -1,3 +1,9 @@
+l10n-conv (1.0.10-1) unstable; urgency=medium
+
+  * Resolve Ruff findings in converters and the CLI. Update translation contribution links.
+
+ -- Daniel Nylander <daniel@danielnylander.se>  Tue, 29 Dec 2026 09:32:51 +0000
+
 l10n-conv (1.0.9-1) unstable; urgency=low
 
   * Initial release. (Closes: #1129393)
